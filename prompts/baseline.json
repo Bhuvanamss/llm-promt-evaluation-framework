@@ -1,0 +1,8 @@
+{
+  "prompt_id": "policy_summary",
+  "prompt_text": "Summarize the policy in exactly 3 bullet points.",
+  "expected_behavior": {
+    "max_bullets": 3,
+    "min_length": 20
+  }
+}
